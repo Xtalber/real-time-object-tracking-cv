@@ -1,0 +1,19 @@
+{
+  "eda": {
+    "n_frames": 170,
+    "total_boxes": 423,
+    "avg_objects_per_frame": 2.488
+  },
+  "evaluation": {
+    "best_model": "IoUTracker_FasterRCNN",
+    "models": {
+      "IoUTracker_FasterRCNN": {
+        "precision_at_iou50": 0.4923,
+        "recall_at_iou50": 1.0,
+        "mota_proxy": -0.0312,
+        "mean_iou": 0.9281,
+        "total_tracks_created": 53
+      }
+    }
+  }
+}
